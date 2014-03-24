@@ -1,4 +1,4 @@
-BackBLAST.py uses graph based algorithm to confirm gene orthology. 
+[BackBLAST.py](https://github.com/LeeBergstrand/BackBLAST-Gene-Cluster-Finder/wiki/BackBLAST.py) uses a graph based algorithm to confirm gene orthology. 
 
 The algorithm steps:
 
