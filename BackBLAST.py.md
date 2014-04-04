@@ -1,6 +1,6 @@
 ### Description: 
 
-A Bio-Python program that takes a list of query proteins and uses local BLASTp to search for highly similer proteins within a local blast database (usally a local db of a target proteome). The program then BLASTps backwards from the found subject proteins to the proteome for which each of original query proteins were found in order to confirm gene orthology. 
+A Bio-Python program that takes a list of query proteins and uses local BLASTp to search for highly similer proteins within a local blast database (usally a local db of a target proteome). The program then BLASTps backwards from the found subject proteins to the proteome for which each the original query proteins were found in order to confirm gene orthology. 
             
 Requirements: 
 
