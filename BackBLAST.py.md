@@ -1,6 +1,6 @@
 ### Description: 
 
-A Bio-Python program that takes a list of query proteins and uses local BLASTp to search for highly similer proteins within a local blast database (usally a local db of a target proteome). The program then BLASTps backward from the found subject proteins to the proteome for which the original query protein is found in order to confirm gene orthology. 
+A Bio-Python program that takes a list of query proteins and uses local BLASTp to search for highly similer proteins within a local blast database (usally a local db of a target proteome). The program then BLASTps backward from the found subject proteins to the proteome for which the original query proteins were found in order to confirm gene orthology. 
             
 Requirements: 
 
@@ -11,6 +11,6 @@ Requirements:
 - MakeBlastDB must be used to create BLASTp databases for both query and subject proteomes.
 - BLAST databases require the FASTA file they were made from be in the same directory.
 
-**Usage:** BackBLAST.py \<queryGeneList.faa\> \<queryProteomes.csv\> \<subject1.faa\> 
+**Usage:** BackBLAST.py \<queryGeneList.faa\> \<queryBLASTDB.faa\> \<subjectBLASTDB.faa\>  
 
-**Example:** BackBLAST.py queryGeneList.faa queryProteomes.csv AUUJ00000000.faa
+**Example:** BackBLAST.py queryGeneList.faa AL123456.3.faa AUUJ00000000.faa
