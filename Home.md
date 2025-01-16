@@ -1,4 +1,4 @@
-**NOTE: this wiki describes BackBLAST v1, which is no longer being maintained. BackBLAST v2 beta, which is described in the README for this repo, is the current active version.**
+**NOTE: this wiki describes BackBLAST v1, which is no longer being maintained. BackBLAST v2 beta, which is described in the README for this repo, is the current active version.** The [BackBLAST algorithm page](https://github.com/LeeBergstrand/BackBLAST-Gene-Cluster-Finder/wiki/BackBLAST-Algorithm) still accurately describes the algorithm performed by `backblast search`, however.
 
 This repository contains a reciprocal BLAST program for filtering down BLAST results to best bidirectional hits. It also contains a toolkit for finding and visualizing BLAST hits for gene clusters within multiple bacterial genomes.
 
